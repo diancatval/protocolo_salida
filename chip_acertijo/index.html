@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chip Acertijo</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body>
+    <script>
+      window.PAGE_CONFIG = {
+        page: "chip_acertijo",
+        content: {
+          title: "ANÁLISIS DE DATOS",
+          text: [
+            "El sistema ha encontrado múltiples valores.",
+            "Solo uno es correcto.",
+            "Identifica el valor válido."
+          ]
+        },
+        options: [
+          { value: "18", correct: false },
+          { value: "34", correct: false },
+          { value: "21", correct: true },
+          { value: "09", correct: false }
+        ],
+        feedback: {
+          correct: [
+            "Valor correcto detectado.",
+            "Dato registrado: 21",
+            "Continúa avanzando por el Bloque K.",
+            "Más adelante encontrarás el siguiente punto de acceso."
+          ],
+          incorrect: "Valor inválido. Intenta nuevamente."
+        }
+      };
+    </script>
+    <script src="/assets/app.js"></script>
+  </body>
+</html>

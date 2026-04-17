@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sistema Activo</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body>
+    <script>
+      window.PAGE_CONFIG = {
+        page: "inicio",
+        content: {
+          title: "SISTEMA ACTIVO",
+          text: [
+            "Este es un juego interactivo.",
+            "Debes completar el recorrido para ganar.",
+            "Puedes intentar salir... o quedarte."
+          ],
+          question: "¿Qué eliges?"
+        },
+        buttons: [
+          {
+            label: "Píldora roja",
+            action: "show_text",
+            next: {
+              text: [
+                "Has elegido ver la verdad.",
+                "Dirígete al Bloque K."
+              ]
+            }
+          },
+          {
+            label: "Píldora azul",
+            action: "show_text",
+            next: {
+              text: [
+                "Has elegido permanecer en el sistema.",
+                "Debes obedecer.",
+                "Dirígete al Bloque D."
+              ]
+            }
+          }
+        ]
+      };
+    </script>
+    <script src="/assets/app.js"></script>
+  </body>
+</html>

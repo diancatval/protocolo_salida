@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Candado Rojo</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body>
+    <script>
+      window.PAGE_CONFIG = {
+        page: "candado_rojo",
+        content: {
+          title: "RECONSTRUCCIÓN DE DATOS",
+          text: [
+            "Los fragmentos han sido detectados.",
+            "Para continuar, debes combinarlos.",
+            "Multiplica los dos valores obtenidos."
+          ]
+        },
+        input: {
+          type: "number",
+          placeholder: "Resultado"
+        },
+        button: {
+          label: "Validar",
+          validation: {
+            correct: 147,
+            success: [
+              "Datos unificados correctamente.",
+              "Acceso concedido.",
+              "Dirígete al Bloque J.",
+              "Allí encontrarás múltiples accesos. Solo uno es correcto."
+            ],
+            error: "Error en la combinación. Intenta nuevamente."
+          }
+        }
+      };
+    </script>
+    <script src="/assets/app.js"></script>
+  </body>
+</html>

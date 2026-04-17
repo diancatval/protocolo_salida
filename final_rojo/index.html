@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Verificación Final</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body>
+    <script>
+      window.PAGE_CONFIG = {
+        page: "final_rojo",
+        content: {
+          title: "VERIFICACIÓN FINAL",
+          text: [
+            "Has llegado al último punto.",
+            "El sistema está inestable.",
+            "",
+            "Ingresa los datos para completar la secuencia."
+          ]
+        },
+        inputs: [
+          {
+            type: "number",
+            placeholder: "Resultado"
+          },
+          {
+            type: "number",
+            placeholder: "Amuleto"
+          }
+        ],
+        button: {
+          label: "Verificar",
+          validation: {
+            correct: [147, 1744],
+            success: [
+              "Acceso concedido.",
+              "",
+              "Felicitaciones.",
+              "Lograste salir del sistema.",
+              "",
+              "Pero recuerda...",
+              "El sistema no desaparece.",
+              "Solo dejas de verlo."
+            ],
+            error: [
+              "Acceso denegado.",
+              "",
+              "Secuencia incorrecta.",
+              "",
+              "Recuerda...",
+              "El sistema se repite.",
+              "Vuelve a intentarlo."
+            ]
+          }
+        }
+      };
+    </script>
+    <script src="/assets/app.js"></script>
+  </body>
+</html>
